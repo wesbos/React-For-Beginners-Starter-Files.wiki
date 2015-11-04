@@ -8,6 +8,10 @@ There are a few possible options:
 * Some users have reported restarting works
 * You can try the [JavaScript Next](https://packagecontrol.io/packages/JavaScriptNext%20-%20ES6%20Syntax) syntax highlighter instead
 
+## I can't see the React tab in my dev tools
+
+Restart your dev tools or your chrome browser entirely
+
 ## What Sublime Text Packages are you using?
 
 → Theme + Colour Scheme → [Cobalt 2](https://packagecontrol.io/packages/Theme%20-%20Cobalt2)
